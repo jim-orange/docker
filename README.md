@@ -17,7 +17,7 @@
 
 ---
 
-![Last Sync](https://img.shields.io/badge/last%20sync-2026--12--01%2022:55:14-green)
+![Last Sync](https://img.shields.io/badge/last%20sync-2026--12--16%2002:50:06-green)
 
 ## ⚡ 快速开始 (Quick Start)
 
